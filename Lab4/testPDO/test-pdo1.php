@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $port = 3306;
-$database = "dotrungnghia_mydb1";
+$database = "tavanquan_mydb1";
 $username = "root";
 $password = "";
 try {

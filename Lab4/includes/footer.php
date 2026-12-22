@@ -23,9 +23,9 @@
                 <!-- Cột 3: Thông tin sinh viên -->
                 <div class="col-md-4 mb-4">
                     <h5 class="fw-bold mb-3">Thông tin sinh viên</h5>
-                    <p class="small mb-2">Họ tên: Đỗ Trung Nghĩa</p>
-                    <p class="small mb-2">MSSV: 2125110261</p>
-                    <p class="small mb-0">Email: dtrungnghia3@gmail.com</p>
+                    <p class="small mb-2">Họ tên: Tạ Văn Quân</p>
+                    <p class="small mb-2">MSSV: 2125110123</p>
+                    <p class="small mb-0">Email: quanngolam@gmail.com</p>
                 </div>
             </div>
 

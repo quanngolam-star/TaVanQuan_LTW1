@@ -5,9 +5,9 @@ class Database
     private string $host = "localhost";
     private string $username = "root";
     private string $password = "";
-    private string $database = "dotrungnghia_mybd1";
+    private string $database = "tavanquan_mydb1";
 
-    public function getConnection()
+    public function getConnection()0
     {
         $conn = new mysqli(
             $this->host,

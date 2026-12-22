@@ -2,7 +2,7 @@
 require_once __DIR__ . "/../models/Student.php";
 
 $host = 'localhost';
-$dbname = 'dotrungnghia_mydb1';
+$dbname = 'tavanquan_mydb1';
 $username = 'root';
 $password = '';
 
