@@ -1,21 +1,16 @@
 <?php
 $database = __DIR__ . "/data/student_db.sqlite";
-try {
-    $dsn = "sqlite:$database";
-    $conn = new PDO($dsn);
-    $conn->setAttribute(
-        PDO::ATTR_ERRMODE,
-        PDO::ERRMODE_EXCEPTION
-    );
-    echo "Kết nối SQLite thành công";
 
-    $sql = "SELECT * FROM students";
-    $stmt = $conn->query($sql);
-    // Đọc và hiển thị dữ liệu
-    $students = $stmt->fetchAll(PDO::FETCH_ASSOC);
-    print_r($students);
+try {
+    $conn = new PDO("sqlite:$database");
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    echo "Kết nối SQLite thành công!<pre>";
+
+    $stmt = $conn->query("SELECT * FROM students");
+    print_r($stmt->fetchAll(PDO::FETCH_ASSOC));
 } catch (PDOException $e) {
     echo "Lỗi: " . $e->getMessage();
 } finally {
+    $stmt = null;
     $conn = null;
 }
